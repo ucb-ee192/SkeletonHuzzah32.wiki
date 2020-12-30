@@ -6,7 +6,7 @@ Other examples are located in:
 https://github.com/platformio/platform-espressif32/blob/master/examples/espidf-hello-world/src/hello_world_main.c
 2. Open and edit the platformio.ini file
 update the default monitor speed to 115200 in platformio.ini file, and also delete the other boards which are not used.  
-The example platformio.ini from SkeletonHuzzah32 can also be used:
+The example platformio.ini from SkeletonHuzzah32 can also be used:  
 https://github.com/ucb-ee192/SkeletonHuzzah32/blob/main/platformio.ini
  
 `[env:featheresp32]  `

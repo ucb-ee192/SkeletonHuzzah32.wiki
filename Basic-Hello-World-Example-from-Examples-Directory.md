@@ -9,11 +9,11 @@ update the default monitor speed to 115200 in platformio.ini file, and also dele
 The example platformio.ini from SkeletonHuzzah32 can also be used:  
 https://github.com/ucb-ee192/SkeletonHuzzah32/blob/main/platformio.ini
  
-`[env:featheresp32]  `
-`platform = espressif32  `
-`framework = espidf  `
-`board = featheresp32  `
-`monitor_speed = 115200  `
+`[env:featheresp32]  `  
+`platform = espressif32  `  
+`framework = espidf  `  
+`board = featheresp32  `  
+`monitor_speed = 115200  `  
 3. build (takes about 6 minutes)
 4. check baud rate in platformio.ini: (monitor_speed = 115200)
 5. upload

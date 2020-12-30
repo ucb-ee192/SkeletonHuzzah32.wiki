@@ -15,7 +15,7 @@ https://github.com/ucb-ee192/SkeletonHuzzah32/blob/main/platformio.ini
 `board = featheresp32  `  
 `monitor_speed = 115200  `  
 
-3. build (takes about 6 minutes)
-4. check baud rate in platformio.ini: (monitor_speed = 115200)
+3. Make sure platformio is using correct serial port, e.g. COMx on Windows.
+4. build (takes about 6 minutes for first time, to build all necessary support files)
 5. upload
-6. works in putty terminal
+6. works in serial monitor (baudrate should be set to 115200 by default). Can also use putty terminal, but may need to close VS studio.

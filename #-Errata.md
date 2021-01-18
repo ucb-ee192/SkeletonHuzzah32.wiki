@@ -1,6 +1,6 @@
 1. Windows filenames:
-ccache: error: Failed to create temporary file 
-It looks like you might be running up against path length limitations on Windows. Windows is limited to 260 character paths by default, and it looks like the total path length for some of these build files is pushing up against that.
+If you get `ccache: error: Failed to create temporary file'   
+Windows is limited to 260 character paths by default, and it looks like the total path length for some of these build files is pushing up against that.
 Use short directory names
 
 2. Furthermore, float cannot be used in interrupt service routines. (probably due to saving state of FPU registers?)  Be careful on this. double is ok, and it may be possible to save FPU state. 

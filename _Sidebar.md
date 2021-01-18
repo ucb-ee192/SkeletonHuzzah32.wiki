@@ -1,3 +1,3 @@
 8. [Errata](https://github.com/ucb-ee192/SkeletonHuzzah32/wiki/%23-Errata) Errata
-9. Text IO
+9. [Text IO](https://github.com/ucb-ee192/SkeletonHuzzah32/wiki/9.-Basic-Text-IO)
 10. Configuring Compiler Variables

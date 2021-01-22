@@ -4,3 +4,4 @@
 10. [Configuring Compiler Variables](https://github.com/ucb-ee192/SkeletonHuzzah32/wiki/10.-Configuring-Options)  
 11.
 12. [Debugging Tools](https://github.com/ucb-ee192/SkeletonHuzzah32/wiki/12.-Debugging)
+13. [Errata](https://github.com/ucb-ee192/SkeletonHuzzah32/wiki/13.-Errata)
